@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Игровая подготовка к ЕГЭ по профильной математике" />
+    <title>Математика: Квест ЕГЭ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="topbar container">
+      <a class="brand" href="#top" aria-label="Математика: Квест ЕГЭ">
+        <span class="brand-mark">∑</span><span>математика<span class="brand-dot">.</span>квест</span>
+      </a>
+      <nav class="nav">
+        <a href="#path">Путь</a>
+        <a href="#library">Библиотека</a>
+        <a href="#format">Формат ЕГЭ</a>
+      </nav>
+      <button class="profile-button" id="profileButton" aria-label="Открыть профиль">
+        <span class="avatar">А</span><span class="profile-xp"><b id="topXp">120</b> XP</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> твой путь к 80+ баллам</p>
+          <h1>Профильная математика — <em>без паники.</em></h1>
+          <p class="hero-text">Проходи уровни, собирай опыт и разбирай каждую ошибку. От простых вычислений до параметров — в твоём темпе.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#path">Продолжить путь <span>→</span></a>
+            <button class="button ghost" id="randomTask">Случайная задача <span>↗</span></button>
+          </div>
+          <div class="trust-row">
+            <div class="faces"><i>М</i><i>Л</i><i>К</i><i>+</i></div>
+            <p><b>12 480 учеников</b><br />уже решают с нами</p>
+          </div>
+        </div>
+        <div class="hero-scene" aria-label="Прогресс подготовки">
+          <div class="orbit orbit-1"></div><div class="orbit orbit-2"></div>
+          <div class="spark spark-a">✦</div><div class="spark spark-b">+</div><div class="spark spark-c">✧</div>
+          <div class="planet"><span>π</span></div>
+          <div class="float-card card-lesson"><span class="mini-icon peach">⌇</span><div><b>Уровень 3</b><small>Планиметрия</small></div><strong>72%</strong></div>
+          <div class="float-card card-streak"><span class="fire">✦</span><div><b>7 дней</b><small>в ударе</small></div></div>
+          <div class="equation">x<sup>2</sup> + 2x − 3 = 0</div>
+        </div>
+      </section>
+
+      <section class="progress-section container" id="path">
+        <div class="section-heading compact"><div><p class="eyebrow"><span></span> твой маршрут</p><h2>Карта подготовки</h2></div><p class="section-note">Твоя цель: <b>80+ баллов</b><br /><span>Осталось 6 уровней</span></p></div>
+        <div class="map-wrap">
+          <div class="map-line"></div>
+          <article class="stage done" data-stage="1"><div class="stage-number">01</div><div class="stage-icon">⌁</div><div class="stage-info"><p>УРОВЕНЬ 1</p><h3>Разминка</h3><span>Вычисления · проценты · графики</span></div><div class="stage-status">✓</div></article>
+          <article class="stage active" data-stage="2"><div class="stage-number">02</div><div class="stage-icon">△</div><div class="stage-info"><p>УРОВЕНЬ 2 <b>• СЕЙЧАС</b></p><h3>Алгебра</h3><span>Уравнения · неравенства · функции</span><div class="mini-progress"><i></i></div></div><button class="round-play" data-open-stage="2" aria-label="Открыть уровень">▶</button></article>
+          <article class="stage locked" data-stage="3"><div class="stage-number">03</div><div class="stage-icon">◒</div><div class="stage-info"><p>УРОВЕНЬ 3</p><h3>Геометрия</h3><span>Планиметрия · стереометрия</span></div><div class="lock">⌑</div></article>
+          <article class="stage locked desktop-stage" data-stage="4"><div class="stage-number">04</div><div class="stage-icon">ƒ</div><div class="stage-info"><p>УРОВЕНЬ 4</p><h3>Функции</h3><span>Исследование · производная</span></div><div class="lock">⌑</div></article>
+          <article class="stage locked desktop-stage" data-stage="5"><div class="stage-number">05</div><div class="stage-icon">∞</div><div class="stage-info"><p>УРОВЕНЬ 5</p><h3>Олимп</h3><span>Параметры · экономика · №19</span></div><div class="lock">⌑</div></article>
+        </div>
+      </section>
+
+      <section class="today-section container">
+        <div class="today-card">
+          <div class="today-title"><div class="calendar"><b>12</b><span>ДЕК</span></div><div><p class="eyebrow"><span></span> план на сегодня</p><h2>Маленький шаг<br />— большой результат</h2></div></div>
+          <div class="daily-tasks">
+            <button class="daily-task checked"><span>✓</span><div><b>Повторить формулы</b><small>5 минут</small></div><em>+10 XP</em></button>
+            <button class="daily-task" data-topic="Квадратные уравнения"><span></span><div><b>Квадратные уравнения</b><small>10 задач · уровень 2</small></div><em>+40 XP</em></button>
+            <button class="daily-task" data-topic="Проценты"><span></span><div><b>Блиц: текстовые задачи</b><small>5 задач · уровень 1</small></div><em>+25 XP</em></button>
+          </div>
+          <div class="today-footer"><span><b id="todayProgress">1</b> из 3 выполнено</span><div class="wide-progress"><i id="wideProgress"></i></div></div>
+        </div>
+        <aside class="quote-card"><span class="quote-mark">“</span><p>Не нужно быть гением. Нужно решать <em>понемногу, но каждый день.</em></p><div><span class="mentor-avatar">Н</span><small>Никита Орлов<br /><b>наставник по математике</b></small></div></aside>
+      </section>
+
+      <section class="library-section" id="library">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow"><span></span> база знаний</p><h2>Все задания —<br /><em>по полочкам.</em></h2></div><p class="lead">2 640 вариантов с решениями,<br />подсказками и разбором ошибок.</p></div>
+          <div class="library-toolbar">
+            <div class="search"><span>⌕</span><input id="taskSearch" type="search" placeholder="Найти тему или задание" /></div>
+            <div class="filters" id="filters"><button class="filter selected" data-filter="all">Все</button><button class="filter" data-filter="1">База</button><button class="filter" data-filter="2">Алгебра</button><button class="filter" data-filter="3">Геометрия</button><button class="filter" data-filter="4">Высший уровень</button></div>
+          </div>
+          <div class="topic-grid" id="topicGrid"></div>
+          <div class="library-bottom"><p id="catalogCount">Показано 12 из 2 640 материалов</p><button class="button dark" id="loadMore">Показать ещё <span>↓</span></button></div>
+        </div>
+      </section>
+
+      <section class="format-section container" id="format">
+        <div class="format-card"><div class="format-head"><p class="eyebrow"><span></span> экзамен без сюрпризов</p><h2>Структура<br />профильного ЕГЭ</h2></div><div class="exam-columns"><div><span class="pill">Часть 1</span><h3>Короткий ответ</h3><p>12 заданий · 1 балл за каждое</p><div class="exam-numbers"><b>1–12</b><span>база + практика</span></div></div><div><span class="pill lavender">Часть 2</span><h3>Развёрнутый ответ</h3><p>7 заданий · до 4 баллов</p><div class="exam-numbers"><b>13–19</b><span>высокий уровень</span></div></div></div><a href="#library" class="text-link">Смотреть все типы заданий <span>→</span></a></div>
+      </section>
+    </main>
+
+    <footer class="footer"><div class="container"><a class="brand" href="#top"><span class="brand-mark">∑</span><span>математика<span class="brand-dot">.</span>квест</span></a><p>Подготовка, которая остаётся с тобой.</p><span>© 2026</span></div></footer>
+
+    <div class="modal-backdrop" id="modalBackdrop" hidden>
+      <article class="task-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="close-modal" id="closeModal" aria-label="Закрыть">×</button>
+        <p class="eyebrow"><span></span> тренировка</p>
+        <p class="task-modal-meta" id="modalMeta"></p>
+        <h2 id="modalTitle"></h2>
+        <div class="problem-box" id="problemBox"></div>
+        <div class="answer-area">
+          <label for="answerInput">Твой ответ</label>
+          <div class="answer-row"><input id="answerInput" autocomplete="off" inputmode="decimal" placeholder="Например: 12 или 2; 3" /><button class="button primary" id="checkAnswer">Проверить</button></div>
+          <p class="answer-feedback" id="answerFeedback" aria-live="polite"></p>
+        </div>
+        <div class="hint-steps" id="hintSteps"></div>
+        <div class="modal-actions"><button class="button ghost" id="showSolution">Показать решение</button><button class="button primary" id="solveTask">Я решил(а) ✓</button></div>
+      </article>
+    </div>
+    <div class="toast" id="toast">+20 XP — задача засчитана!</div>
+    <script src="script.js"></script>
+  </body>
+</html>
